@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manas Kumar | Full-Stack Software Engineer & UI/UX Architect</title>
+    <meta name="description" content="Official portfolio of Manas Kumar - Full-Stack Engineer, UI/UX Designer & AI Solutions Specialist. Explore modern web applications, projects, and expertise.">
+    <meta name="keywords" content="Manas Kumar, Portfolio, Software Engineer, Full Stack Developer, Web Development, React, Node.js, UI/UX Design">
+    <meta name="author" content="Manas Kumar">
+
+    <!-- Open Graph / Social Media Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Manas Kumar | Full-Stack Software Engineer">
+    <meta property="og:description" content="Explore cutting-edge web applications, UI designs, and full-stack software solutions.">
+    <meta property="og:image" content="assets/hero_avatar.jpg">
+    <meta property="og:url" content="https://manaskumar9241.github.io/portfolio">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Glow & Particle Canvas -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Manas<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-layer-group"></i> Skills</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm btn-glow">Hire Me</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-status">
+                        <span class="pulse-dot"></span> Available for New Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Manas Kumar</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-text" id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Building high-performance, scalable web applications with pixel-perfect UI designs, 
+                        robust backend architectures, and seamless user experiences.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            <span>Explore Work</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-lg">
+                            <span>Get In Touch</span> <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Manaskumar9241" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="mailto:manas.kumar@example.com" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="glass-card portrait-card">
+                        <div class="portrait-glow"></div>
+                        <img src="assets/hero_avatar.jpg" alt="Manas Kumar Portrait" class="portrait-img">
+                        <div class="floating-tag tag-1">
+                            <i class="fa-brands fa-react text-cyan"></i> React & Node.js
+                        </div>
+                        <div class="floating-tag tag-2">
+                            <i class="fa-solid fa-bolt text-yellow"></i> Fast & Responsive
+                        </div>
+                        <div class="floating-tag tag-3">
+                            <i class="fa-solid fa-wand-magic-sparkles text-purple"></i> UI/UX Designer
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="container">
+                <div class="stats-bar glass-card">
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="3">0+</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="25">0+</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="15">0+</h3>
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="99">0%</h3>
+                        <p class="stat-label">Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge"><i class="fa-solid fa-user"></i> About Me</span>
+                    <h2 class="section-title">Driven by Innovation & Craftsmanship</h2>
+                    <p class="section-subtitle">Transforming complex ideas into sleek, functional digital products.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Clean & Scalable Code</h3>
+                        <p>I focus on writing clean, modular, and maintainable code adhering to industry standards and best practices for high performance.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-paintbrush"></i>
+                        </div>
+                        <h3>Modern UI/UX Design</h3>
+                        <p>Crafting visually engaging interfaces with glassmorphism, micro-animations, accessible layouts, and seamless mobile responsiveness.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3>Full-Stack Solutions</h3>
+                        <p>From frontend interfaces to server-side APIs, database integration, and cloud deployment, providing complete end-to-end applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section-padding" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-badge"><i class="fa-solid fa-laptop-code"></i> Portfolio Showcase</span>
+                        <h2 class="section-title">Featured Projects</h2>
+                    </div>
+                    
+                    <!-- Filter Buttons -->
+                    <div class="project-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                        <button class="filter-btn" data-filter="frontend">Frontend</button>
+                        <button class="filter-btn" data-filter="ai">AI / SaaS</button>
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card" data-category="ai fullstack">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_ai_dashboard.jpg" alt="AI Analytics Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal" data-project="project-1" aria-label="View Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://github.com/Manaskumar9241" target="_blank" class="btn-icon" aria-label="View Code">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">AI / SaaS Platform</span>
+                            <h3 class="project-title">NexAI Analytics Suite</h3>
+                            <p class="project-desc">A real-time AI-powered analytics and data visualization platform built for enterprise metric tracking.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Chart.js</span>
+                                <span class="tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card" data-category="fullstack">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_ecom_app.jpg" alt="Luxury E-Commerce Platform" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal" data-project="project-2" aria-label="View Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://github.com/Manaskumar9241" target="_blank" class="btn-icon" aria-label="View Code">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Full Stack E-Commerce</span>
+                            <h3 class="project-title">LuxeCraft Shopping Experience</h3>
+                            <p class="project-desc">High-performance e-commerce platform with dynamic cart state, Stripe checkout, and user authorization.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card" data-category="frontend ai">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_saas_platform.jpg" alt="Team Collaboration Workspace" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-modal" data-project="project-3" aria-label="View Details">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                                <a href="https://github.com/Manaskumar9241" target="_blank" class="btn-icon" aria-label="View Code">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">SaaS Workflow</span>
+                            <h3 class="project-title">Synapse Flow Workspace</h3>
+                            <p class="project-desc">Collaborative team workspace with real-time kanban boards, task automations, and intelligent document sync.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5/CSS3</span>
+                                <span class="tag">WebSockets</span>
+                                <span class="tag">Vanilla JS</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section-padding" id="skills">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge"><i class="fa-solid fa-layer-group"></i> Technical Expertise</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <p class="section-subtitle">Proficiency across modern web technologies and frameworks.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill Column 1: Frontend -->
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-desktop text-cyan"></i> Frontend Development</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5 / CSS3 / Vanilla JS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 95%;"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React.js / Next.js</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 90%;"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Responsive UI / Glassmorphism</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 95%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Column 2: Backend & Database -->
+                    <div class="skill-category glass-card">
+                        <h3><i class="fa-solid fa-server text-purple"></i> Backend & Database</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Node.js / Express</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 88%;"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>RESTful APIs & GraphQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 85%;"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MongoDB / PostgreSQL / Git</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-bar" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge"><i class="fa-solid fa-paper-plane"></i> Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Have a project in mind or want to collaborate? Send me a message!</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Cards -->
+                    <div class="contact-info">
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>manaskumar9241@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>India (Available Remotely Worldwide)</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <h4>Status</h4>
+                                <p>Open for Freelance & Full-time Roles</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form glass-card" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Project Inquiry / Job Opportunity">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Tell me about your project or inquiry..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Detail Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#hero" class="footer-logo">&lt;Manas/&gt;</a>
+                <p>&copy; 2026 Manas Kumar. Designed & Built with HTML, CSS & JavaScript.</p>
+            </div>
+            <div class="footer-right">
+                <a href="https://github.com/Manaskumar9241" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub Repository</a>
+                <a href="#hero" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
